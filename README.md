@@ -3,7 +3,7 @@
 ## ⚠️ Project Context & Authorship
 This repository highlights my specific engineering contributions to the **Wheelyze Tyre Health Detection** academic team project. 
 
-* **My Role:** Backend & AI Integration (Multi-stage data routing and model cross-verification).
+* **My Role:** Backend & ML Integration (Multi-stage data routing and model cross-verification).
 * **Repository Note:** The original team repository's commit history was consolidated and pushed by a single team member during the final submission. I created this standalone repository to accurately document, isolate, and showcase the specific backend AI architecture I developed.
 * **Full Project:** The complete, integrated team application can be found at the [AAC-Open-Source-Pool Repository](https://github.com/AAC-Open-Source-Pool/Wheelyze-Tyre-Health-Detection).
 
